@@ -184,5 +184,12 @@ Nova prefers FLAT colours, but with more creativity and depth. Reference: `toolk
 | 20 | Japan | Yuki-onna (the snow woman; a mountain hut in a blizzard) |
 | 21 | Sri Lanka | Mohini (the woman in white with a baby on a lonely road) |
 | 22 | Malaysia | Hantu Tinggi (the too-tall ghost; it grows taller the more you look up) |
+| 23 | Japan | Noppera-bō (the faceless ghost: a stranger turns around with a smooth, blank face; then the noodle seller you run to wipes his face too) |
+| 24 | Philippines | Aswang (the shape-shifter of the barrio; the "tik-tik" sound that is loud when it is far and soft when it is near; NO gore) |
+| 25 | South Korea | Gumiho (the nine-tailed fox in a hanbok on a mountain road; the fox bead; creepy, not romantic) |
+| 26 | Japan | Rokurokubi (the woman whose neck stretches across the inn room at night while she sleeps) |
+| 27 | Indonesia | Genderuwo (the huge hairy spirit of old trees and stone buildings that throws pebbles and imitates voices; skip the adult parts of the lore) |
+| 28 | Nepal | Kichkandi (the woman in white on a lonely Himalayan trail whose feet face backwards) |
+| 29 | Thailand | Nang Takian (the spirit of the takian tree; never cut it down; a woman crying at the boatyard at night) |
 
-(Rows 16-22 added 2026-11-26 by the run that made ep15, from the ideas in LOG.md; Nova can reorder them.)
+(Rows 16-22 added 2026-11-26 by the run that made ep15, from the ideas in LOG.md; rows 23-29 added 2026-11-30 by the run that made ep23 (Hantu Tinggi = row 22). Nova can reorder them; audience requests from the comments go first.)
